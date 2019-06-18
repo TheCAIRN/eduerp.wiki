@@ -14,10 +14,10 @@ Hovering over each of the toolbar icons will tell you what the icon does.  The t
 * N New - enter a new record
 
 ## View record
-* << First - view the first record in the search results
-* < Previous - view the previous record in the search results
-* > Next - view the next record in the search results
-* >> Last - view the last record in the search results
+* &lt;&lt; First - view the first record in the search results
+* &lt; Previous - view the previous record in the search results
+* &gt; Next - view the next record in the search results
+* &gt;&gt; Last - view the last record in the search results
 * L List - view the search results list
 * E Edit - edit the current record
 * N New - enter a new record
